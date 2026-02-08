@@ -1,0 +1,64 @@
+categories:
+  structure:
+    - name: "has_atoms"
+      description: "구조에 원자가 1개 이상 존재해야 한다"
+      check_type: "min_count"
+      threshold: 1
+      unit: "atoms"
+
+    - name: "min_distance"
+      description: "최소 원자간 거리가 0.5 A 이상이어야 한다"
+      check_type: "min_value"
+      threshold: 0.5
+      unit: "angstrom"
+
+    - name: "positive_volume"
+      description: "격자 부피가 양수여야 한다"
+      check_type: "positive"
+      threshold: 0.0
+      unit: "angstrom^3"
+
+    - name: "reasonable_density"
+      description: "밀도가 0.5~25 g/cm^3 범위여야 한다"
+      check_type: "range"
+      threshold:
+        min: 0.5
+        max: 25.0
+      unit: "g/cm^3"
+
+  energy:
+    - name: "energy_per_atom_range"
+      description: "원자당 에너지가 -15~5 eV 범위여야 한다"
+      check_type: "range"
+      threshold:
+        min: -15.0
+        max: 5.0
+      unit: "eV/atom"
+
+    - name: "formation_energy_range"
+      description: "생성 에너지가 -5~5 eV/atom 범위여야 한다"
+      check_type: "range"
+      threshold:
+        min: -5.0
+        max: 5.0
+      unit: "eV/atom"
+
+  forces:
+    - name: "max_force_magnitude"
+      description: "최대 힘 크기가 50 eV/A 이하여야 한다"
+      check_type: "max_value"
+      threshold: 50.0
+      unit: "eV/angstrom"
+
+    - name: "force_balance"
+      description: "전체 힘의 합이 0에 가까워야 한다"
+      check_type: "max_value"
+      threshold: 0.1
+      unit: "eV/angstrom"
+
+  stress:
+    - name: "stress_magnitude"
+      description: "스트레스 텐서 성분이 100 GPa 이하여야 한다"
+      check_type: "max_value"
+      threshold: 100.0
+      unit: "GPa"

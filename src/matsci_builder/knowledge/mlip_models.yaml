@@ -1,0 +1,84 @@
+models:
+  mace-mp-0:
+    name: "MACE-MP-0"
+    type: "equivariant_message_passing"
+    elements: "all (89 elements)"
+    training_data: "MPtrj (150K structures)"
+    energy_mae_mev: 11.8
+    force_mae_mev_A: 37.6
+    best_for:
+      - "phonons"
+      - "diffusion"
+      - "complex oxides"
+    checkpoints:
+      - "small"
+      - "medium"
+      - "large"
+    gpu_required: false
+    python_package: "mace-torch"
+
+  chgnet:
+    name: "CHGNet"
+    type: "graph_neural_network"
+    elements: "all (89 elements)"
+    training_data: "MPtrj (150K structures)"
+    energy_mae_mev: 22
+    force_mae_mev_A: 51
+    best_for:
+      - "charge-dependent"
+      - "battery"
+      - "fast_screening"
+    gpu_required: false
+    python_package: "chgnet"
+
+  severnet:
+    name: "SevenNet"
+    type: "equivariant_graph_neural_network"
+    elements: "all (89 elements)"
+    training_data: "MPtrj"
+    energy_mae_mev: 13.2
+    force_mae_mev_A: 41.0
+    best_for:
+      - "parallel_md"
+      - "large_systems"
+    gpu_required: true
+    python_package: "sevenet"
+
+  m3gnet:
+    name: "M3GNet"
+    type: "graph_neural_network"
+    elements: "all (89 elements)"
+    training_data: "MPF.2021.2.8"
+    energy_mae_mev: 28
+    force_mae_mev_A: 71
+    best_for:
+      - "structure_relaxation"
+      - "quick_screening"
+    gpu_required: false
+    python_package: "matgl"
+
+  mattersim:
+    name: "MatterSim"
+    type: "deep_potential"
+    elements: "all (89 elements)"
+    training_data: "MPtrj + custom"
+    energy_mae_mev: 15.0
+    force_mae_mev_A: 45.0
+    best_for:
+      - "general_purpose"
+      - "transfer_learning"
+    gpu_required: false
+    python_package: "mattersim"
+
+  orb:
+    name: "ORB"
+    type: "equivariant_neural_network"
+    elements: "all (89 elements)"
+    training_data: "MPtrj + Alexandria"
+    energy_mae_mev: 12.5
+    force_mae_mev_A: 39.0
+    best_for:
+      - "high_accuracy"
+      - "organic_inorganic"
+    gpu_required: true
+    python_package: "orb-models"

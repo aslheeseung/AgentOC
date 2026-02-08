@@ -1,0 +1,58 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "matsci-agent-builder"
+version = "0.3.0"
+description = "Materials Science Research Agent Builder — Multi-agent system for automated computational materials research"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "MatSci Team" }]
+
+dependencies = [
+    # Core
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "typer>=0.12",
+    "rich>=13.0",
+    "structlog>=24.0",
+    # LLM
+    "anthropic>=0.40",
+    "openai>=1.0",
+    # Memory
+    "chromadb>=0.5",
+    "aiosqlite>=0.20",
+    # DAG
+    "networkx>=3.0",
+    # Materials Science (optional but common)
+    "pymatgen>=2024.1",
+    "ase>=3.23",
+]
+
+[project.optional-dependencies]
+ml = [
+    "torch>=2.0",
+    "torch_geometric>=2.5",
+    "optuna>=3.0",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+matsci-builder = "matsci_builder.cli.main:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/matsci_builder"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

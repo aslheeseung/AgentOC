@@ -1,0 +1,160 @@
+elements:
+  H:
+    symbol: "H"
+    name: "Hydrogen"
+    atomic_number: 1
+    atomic_mass: 1.008
+    electronegativity: 2.20
+    covalent_radius: 0.31
+
+  C:
+    symbol: "C"
+    name: "Carbon"
+    atomic_number: 6
+    atomic_mass: 12.011
+    electronegativity: 2.55
+    covalent_radius: 0.76
+
+  N:
+    symbol: "N"
+    name: "Nitrogen"
+    atomic_number: 7
+    atomic_mass: 14.007
+    electronegativity: 3.04
+    covalent_radius: 0.71
+
+  O:
+    symbol: "O"
+    name: "Oxygen"
+    atomic_number: 8
+    atomic_mass: 15.999
+    electronegativity: 3.44
+    covalent_radius: 0.66
+
+  F:
+    symbol: "F"
+    name: "Fluorine"
+    atomic_number: 9
+    atomic_mass: 18.998
+    electronegativity: 3.98
+    covalent_radius: 0.57
+
+  Na:
+    symbol: "Na"
+    name: "Sodium"
+    atomic_number: 11
+    atomic_mass: 22.990
+    electronegativity: 0.93
+    covalent_radius: 1.66
+
+  Al:
+    symbol: "Al"
+    name: "Aluminum"
+    atomic_number: 13
+    atomic_mass: 26.982
+    electronegativity: 1.61
+    covalent_radius: 1.21
+
+  Si:
+    symbol: "Si"
+    name: "Silicon"
+    atomic_number: 14
+    atomic_mass: 28.086
+    electronegativity: 1.90
+    covalent_radius: 1.11
+
+  P:
+    symbol: "P"
+    name: "Phosphorus"
+    atomic_number: 15
+    atomic_mass: 30.974
+    electronegativity: 2.19
+    covalent_radius: 1.07
+
+  S:
+    symbol: "S"
+    name: "Sulfur"
+    atomic_number: 16
+    atomic_mass: 32.065
+    electronegativity: 2.58
+    covalent_radius: 1.05
+
+  Cl:
+    symbol: "Cl"
+    name: "Chlorine"
+    atomic_number: 17
+    atomic_mass: 35.453
+    electronegativity: 3.16
+    covalent_radius: 1.02
+
+  K:
+    symbol: "K"
+    name: "Potassium"
+    atomic_number: 19
+    atomic_mass: 39.098
+    electronegativity: 0.82
+    covalent_radius: 2.03
+
+  Ca:
+    symbol: "Ca"
+    name: "Calcium"
+    atomic_number: 20
+    atomic_mass: 40.078
+    electronegativity: 1.00
+    covalent_radius: 1.76
+
+  Ti:
+    symbol: "Ti"
+    name: "Titanium"
+    atomic_number: 22
+    atomic_mass: 47.867
+    electronegativity: 1.54
+    covalent_radius: 1.60
+
+  Fe:
+    symbol: "Fe"
+    name: "Iron"
+    atomic_number: 26
+    atomic_mass: 55.845
+    electronegativity: 1.83
+    covalent_radius: 1.52
+
+  Co:
+    symbol: "Co"
+    name: "Cobalt"
+    atomic_number: 27
+    atomic_mass: 58.933
+    electronegativity: 1.88
+    covalent_radius: 1.50
+
+  Ni:
+    symbol: "Ni"
+    name: "Nickel"
+    atomic_number: 28
+    atomic_mass: 58.693
+    electronegativity: 1.91
+    covalent_radius: 1.24
+
+  Cu:
+    symbol: "Cu"
+    name: "Copper"
+    atomic_number: 29
+    atomic_mass: 63.546
+    electronegativity: 1.90
+    covalent_radius: 1.32
+
+  Zn:
+    symbol: "Zn"
+    name: "Zinc"
+    atomic_number: 30
+    atomic_mass: 65.380
+    electronegativity: 1.65
+    covalent_radius: 1.22
+
+  Li:
+    symbol: "Li"
+    name: "Lithium"
+    atomic_number: 3
+    atomic_mass: 6.941
+    electronegativity: 0.98
+    covalent_radius: 1.28

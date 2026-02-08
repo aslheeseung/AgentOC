@@ -1,0 +1,85 @@
+benchmarks:
+  matbench_discovery:
+    name: "Matbench Discovery"
+    description: "Materials stability prediction benchmark"
+    tasks:
+      - name: "is_stable"
+        description: "이진 안정성 예측 (안정/불안정)"
+        target: "is_stable"
+        units: "boolean"
+        dataset_size: 257361
+        metric: "F1"
+
+      - name: "e_above_hull"
+        description: "볼록 껍질 위 에너지 예측"
+        target: "e_above_hull"
+        units: "eV/atom"
+        dataset_size: 257361
+        metric: "MAE"
+
+  matbench_v0_1:
+    name: "Matbench v0.1"
+    description: "Materials property prediction benchmark suite"
+    tasks:
+      - name: "matbench_dielectric"
+        description: "유전 상수 (refractive index) 예측"
+        target: "n"
+        units: "dimensionless"
+        dataset_size: 4764
+        metric: "MAE"
+
+      - name: "matbench_jdft2d"
+        description: "2D 재료 엑스폴리에이션 에너지 예측"
+        target: "exfoliation_en"
+        units: "meV/atom"
+        dataset_size: 636
+        metric: "MAE"
+
+      - name: "matbench_log_gvrh"
+        description: "전단 탄성 계수 (log10) 예측"
+        target: "log10(G_VRH)"
+        units: "log10(GPa)"
+        dataset_size: 10987
+        metric: "MAE"
+
+      - name: "matbench_log_kvrh"
+        description: "체적 탄성 계수 (log10) 예측"
+        target: "log10(K_VRH)"
+        units: "log10(GPa)"
+        dataset_size: 10987
+        metric: "MAE"
+
+      - name: "matbench_mp_e_form"
+        description: "생성 에너지 예측"
+        target: "e_form"
+        units: "eV/atom"
+        dataset_size: 132752
+        metric: "MAE"
+
+      - name: "matbench_mp_gap"
+        description: "밴드갭 예측"
+        target: "gap"
+        units: "eV"
+        dataset_size: 106113
+        metric: "MAE"
+
+      - name: "matbench_mp_is_metal"
+        description: "금속/비금속 분류"
+        target: "is_metal"
+        units: "boolean"
+        dataset_size: 106113
+        metric: "ROCAUC"
+
+      - name: "matbench_perovskites"
+        description: "페로브스카이트 생성 에너지 예측"
+        target: "e_form"
+        units: "eV"
+        dataset_size: 18928
+        metric: "MAE"
+
+      - name: "matbench_phonons"
+        description: "최대 포논 주파수 예측"
+        target: "last_phdos_peak"
+        units: "1/cm"
+        dataset_size: 1265
+        metric: "MAE"
